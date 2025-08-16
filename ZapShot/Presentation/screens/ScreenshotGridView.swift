@@ -60,3 +60,10 @@ struct ScreenshotGridView: View {
 #Preview {
     ScreenshotGridView()
 }
+
+//dark mode preview
+
+
+#Preview("dark") {
+    ScreenshotGridView().preferredColorScheme(.dark)
+}
